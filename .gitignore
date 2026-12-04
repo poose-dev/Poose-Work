@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Playwright
+e2e/resultados
+e2e/capturas
+playwright-report
+
+# Variáveis de ambiente e segredos (o repositório é público)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Backups e dumps locais: nunca vão para o git
+*.sql
+!server/migrations/*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+memoria-backup-*.json
+
+# Capturas do Playwright MCP (geradas por agentes, não fazem parte do projeto)
+.playwright-mcp/

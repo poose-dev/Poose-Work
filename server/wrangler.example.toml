@@ -1,0 +1,12 @@
+name = "poose-work-api"
+main = "./worker.ts"
+compatibility_date = "2026-12-04"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+POOSE_SITE_URL = "https://app.example.com/"
+POOSE_EMAIL_FROM = "Poose Work <contas@example.com>"
+
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "substitua-pelo-id"
