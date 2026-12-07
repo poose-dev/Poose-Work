@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 import { recursosDeIcones } from './vite-recursos-de-icones.ts'
 
-/** Subcaminho do site no GitHub Pages (https://daniel-rps.github.io/memoria/). */
+/** Base padrão para build e preview locais. O workflow do Pages passa a base da publicação. */
 const BASE_DO_SITE = '/memoria/'
 
 /**

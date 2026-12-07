@@ -92,3 +92,4 @@ Fases 1 a 8 concluídas: app completo para o uso planejado. Mudanças agora são
 - Ajuste 03/12/2026: **Semana** e **Mês** ganharam busca por título de tarefas, grupos e itens e filtro por múltiplos grupos no período aberto.
 - Ajuste 04/12/2026: MemorIA passa a se chamar **Poose Work**, com símbolo e paleta da Poose nos temas claro e escuro, fonte Armstrong e novos ícones de navegador.
 - Ajuste 04/12/2026: fase de contas online do **Poose Work**, com login, convites e recuperação por e-mail, API e migração PostgreSQL. O calendário segue local.
+- Ajuste 07/12/2026: o build de publicação usa o subcaminho do GitHub Pages para corrigir os erros 404 nos arquivos do Poose Work.

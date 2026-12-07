@@ -4,6 +4,8 @@
 
 # Poose Work
 
+O workflow de publicação usa o subcaminho informado pelo GitHub Pages para carregar os arquivos e abrir as rotas do app.
+
 **Modo online em desenvolvimento.** A fase de contas inclui login Poose Work, convites administrativos e recuperação de senha por e-mail, com API e migração PostgreSQL. O calendário descrito abaixo continua no modo local. [Como rodar e testar as contas online](docs/agentes/contas-online.md).
 
 App pessoal de organização em formato de calendário. Reúne tarefas do dia, subtarefas, **grupos de tarefas**, categorias coloridas e **procedimentos**: etapas numeradas de algo que você repete, como uma configuração de servidor ou uma rotina mensal.
